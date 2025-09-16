@@ -120,7 +120,7 @@ const App: React.FC = () => {
     return true;
   });
 
-  const visibleTodos = filtered; // TaskList's container limits visible height (5 items approx)
+  const visibleTodos = filtered;
 
   const checkAllDone = () => {
     if (visibleTodos.length > 0 && visibleTodos.every(t => t.completed)) {
